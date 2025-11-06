@@ -1,0 +1,118 @@
+/* 🌈 Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #222;
+}
+
+/* 🧩 App container */
+#root {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffffcc;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+}
+
+/* 🎯 Title */
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+/* 💡 Category List */
+h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.category-link {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: #3f51b5;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.category-link:hover {
+  background: #283593;
+}
+
+/* 📝 Question Card */
+.question-card {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 100%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.question-card p {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* 🔘 Options */
+label {
+  display: block;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 6px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+label:hover {
+  background: #e0e0e0;
+}
+
+/* 🚀 Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2196f3;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1769aa;
+}
+
+/* 🎉 Result Page */
+.result-container {
+  text-align: center;
+}
+
+.result-container h2 {
+  color: #2e7d32;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.result-container h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
